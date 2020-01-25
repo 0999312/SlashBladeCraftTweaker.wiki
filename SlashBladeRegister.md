@@ -6,6 +6,7 @@ To register a custom blade ItemStack, you need use:
 `SlashBladeRegister.registerCustomBlade(String name,IItemStack your_blade);`
 name is **NOT** your blade's Translation Key. It's just a "Registry Name"(not Item's Registry Name) used in SlashBlade's BladeRegistry Map.
 Registered ItemStack will appear on SlashBlade's Creative tab.
+
 注册一个新的自定义拔刀剑ItemStack，需要使用下面的语句：
 `SlashBladeRegister.registerCustomBlade(String name,IItemStack your_blade);`
 name 不是这个刀的本地化Translation Key。 它只是一个用在拔刀剑本体的BladeRegistry Map上的"Registry Name"(不是物品的注册名)。
